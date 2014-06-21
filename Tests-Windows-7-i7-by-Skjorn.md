@@ -3,11 +3,33 @@ Machine: _Windows 7, Intel Core i7 CPU 3.4 GHz, 4 GB DDR3 RAM, SATA hard drive 7
 
 ## Photoshop CS2
 
-TODO
+### Built-in script
+
+| Flavour    | Export format    | Time     | Speed-up |
+|:-----------|:----------------:|---------:|:--------:|
+| All layers | PSD              | 24:02.68 | --       |
+| All layers | TGA (24 bit)     | 01:11.08 | --       |
+| All layers | JPG (quality 12) | 01:20.37 | --       |
+
+_Note: PNG export not supported by the built-in script in CS2._
+
+### Original script (February 12, 2014)
+
+| Flavour    | Export format    | Time     | Speed-up |
+|:-----------|:----------------:|---------:|:--------:|
+| All layers | PNG (24 bit)     | 04:57.65 | --       |
+| All layers | JPG (quality 12) | 00:41.11 | 1.95     |
+
+### Tagged 'skjorn' (June 20, 2014)
+
+| Flavour             | Export format    | Time     | Speed-up |
+|:--------------------|:----------------:|---------:|:--------:|
+| All layers          | TGA (24 bit)     | 00:17.05 | 4.17     |
+| Visible layers only | TGA (24 bit)     | 00:18.00 | 3.95     |
 
 ## Photoshop CC 2014
 
-### Built-in Script
+### Built-in script
 
 | Flavour    | Export format    | Time     | Speed-up |
 |:-----------|:----------------:|---------:|:--------:|
