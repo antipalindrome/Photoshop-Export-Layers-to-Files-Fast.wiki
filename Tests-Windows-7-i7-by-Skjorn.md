@@ -22,10 +22,12 @@ _Note: PNG export not supported by the built-in script in CS2._
 
 ### Tagged 'skjorn' (June 20, 2014)
 
-| Flavour             | Export format    | Time     | Speed-up |
-|:--------------------|:----------------:|---------:|:--------:|
-| All layers          | TGA (24 bit)     | 00:17.05 | 4.17     |
-| Visible layers only | TGA (24 bit)     | 00:18.00 | 3.95     |
+| Flavour             | Export format    | Time     | Speed-up vs. built-in | Speed-up vs. original |
+|:--------------------|:----------------:|---------:|:---------------------:|:---------------------:|
+| All layers          | TGA (24 bit)     | 00:17.05 | 4.17                  | --                    |
+| Visible layers only | TGA (24 bit)     | 00:18.00 | 3.95                  | --                    |
+| All layers          | PNG (24 bit)     | 03:56.49 | --                    | 1.26                  |
+| All layers          | JPG (quality 12) | 00:26.77 | 3.00                  | 1.54                  |
 
 ## Photoshop CC 2014
 
