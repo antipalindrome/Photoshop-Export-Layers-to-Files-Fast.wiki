@@ -3,8 +3,8 @@ Machine: _Windows 7, Intel Core i7 CPU 3.4 GHz, 4 GB DDR3 RAM, SATA hard drive 7
 
 ## Photoshop CS2
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+TODO
 
 ## Photoshop CC 2014
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+TODO
