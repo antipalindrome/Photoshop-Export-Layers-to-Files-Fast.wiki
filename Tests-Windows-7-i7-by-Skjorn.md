@@ -35,6 +35,7 @@ _Note: PNG export not supported by the built-in script in CS2._
 |:-----------|:----------------:|---------:|:--------:|
 | All layers | TGA (24 bit)     | 01:31.00 | --       |
 | All layers | JPG (quality 12) | 01:28.71 | --       |
+| All layers | PNG (24 bit)     | 31:36.83 | --       |
 
 ### Tagged 'skjorn' (June 20, 2014)
 
@@ -43,3 +44,4 @@ _Note: PNG export not supported by the built-in script in CS2._
 | All layers          | TGA (24 bit)     | 00:19.49 | 4.67     |
 | Visible layers only | TGA (24 bit)     | 00:22.93 | 3.97     |
 | All layers          | JPG (quality 12) | 00:45.03 | 1.97     |
+| All layers          | PNG (24 bit)     | 04:15.77 | 7.42     |
