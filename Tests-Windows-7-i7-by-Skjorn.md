@@ -29,6 +29,15 @@ _Note: PNG export not supported by the built-in script in CS2._
 | All layers          | PNG (24 bit)     | 03:56.49 | --                    | 1.26                  |
 | All layers          | JPG (quality 12) | 00:26.77 | 3.00                  | 1.54                  |
 
+### With progress bars, tagged 'progress_bars' (June 23, 2014)
+
+| Flavour             | Export format    | Time     | Speed-up vs. built-in | Speed-up vs. last release |
+|:--------------------|:----------------:|---------:|:---------------------:|:-------------------------:|
+| All layers          | TGA (24 bit)     | 00:20.35 | 3.49                  | 0.84 (slower)             |
+| Visible layers only | TGA (24 bit)     | 00:19.23 | 3.70                  | 0.94 (slower)             |
+| All layers          | PNG (24 bit)     | 03:55.36 | --                    | 1.00                      |
+| All layers          | JPG (quality 12) | 00:31.01 | 2.59                  | 0.86 (slower)             |
+
 ## Photoshop CC 2014
 
 ### Built-in script
