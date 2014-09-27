@@ -2,8 +2,7 @@ Some proposed features are unlikely to be implemented. See [[Refused features|Re
 
 Planned features (ordered randomly):
 
-- [X] Add an option for file name prefix (see issue #13).
-- [X] Add more options for PNG and JPG (see issue #14).
-- [X] Support automatic indices for file names instead of layer names (see issue #16).
 - [X] Option to treat the lowest layer as background (see issue #15).
-- [ ] Option to trim transparent layers before exporting (see issue #5).
+- [X] Option to trim transparent layers before exporting (see issue #5).
+- [ ] Export groups as folders (see issue #17).
+- [ ] Create alpha channel from transparency for each exported layer (see issue #20).
